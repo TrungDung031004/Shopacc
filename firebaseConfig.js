@@ -1,9 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
-// Nếu bạn làm thêm tính năng Auth và Storage, chúng ta sẽ import thêm sau
 
-// CHÚ Ý: Bạn cần thay thế đoạn code trong ngoặc nhọn này 
-// bằng config lấy từ Firebase Console của bạn.
 const firebaseConfig = {
   apiKey: "AIzaSyBcSWm-T3sPcsuf1pV1gEZRIhEsg17Fuaw",
   authDomain: "shopacc-fcf00.firebaseapp.com",
